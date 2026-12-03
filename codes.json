@@ -1510,6 +1510,6 @@
     "added_at": "2026-12-03T12:25:40.992865+00:00",
     "target_discord_ids": null,
     "status": "active",
-    "redeem_attempted": false
+    "redeem_attempted": true
   }
 }
