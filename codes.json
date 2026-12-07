@@ -1511,5 +1511,12 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "Bw8J2DVqe": {
+    "added_by": "scraper",
+    "added_at": "2026-12-07T10:34:14.317120+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
