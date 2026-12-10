@@ -1518,5 +1518,12 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "OFFICIAL12STORE10": {
+    "added_by": "scraper",
+    "added_at": "2026-12-10T12:04:19.485930+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
