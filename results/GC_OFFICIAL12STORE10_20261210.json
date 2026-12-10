@@ -1,15 +1,15 @@
 {
   "code": "OFFICIAL12STORE10",
-  "summary": "Redeemed 215/218 | Too late 0/218 | Failed 3/218",
+  "summary": "Redeemed 218/218 | Too late 0/218 | Failed 0/218",
   "counts": {
     "players": 218,
-    "redeemed": 215,
+    "redeemed": 218,
     "too_late": 0,
-    "failed": 3,
+    "failed": 0,
     "not_eligible": 0,
     "invalid_id": 0
   },
-  "updated_at": "2026-12-10T12:14:51.725363+00:00",
+  "updated_at": "2026-12-10T12:34:43.308386+00:00",
   "results": {
     "76402332": {
       "status_class": "success",
@@ -597,9 +597,9 @@
       "timestamp": "2026-12-10T12:10:09.434643+00:00"
     },
     "89375314": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-10T12:10:09.434643+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-10T12:34:43.308386+00:00"
     },
     "89899167": {
       "status_class": "success",
@@ -882,9 +882,9 @@
       "timestamp": "2026-12-10T12:12:58.516888+00:00"
     },
     "89261997": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-10T12:12:58.516888+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-10T12:34:43.308386+00:00"
     },
     "115668898": {
       "status_class": "success",
@@ -1037,9 +1037,9 @@
       "timestamp": "2026-12-10T12:14:51.725363+00:00"
     },
     "106841445": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-10T12:14:51.725363+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-10T12:34:43.308386+00:00"
     },
     "88113943": {
       "status_class": "success",
