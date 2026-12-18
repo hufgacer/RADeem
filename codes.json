@@ -1525,5 +1525,12 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "WEEWOO2GETHER": {
+    "added_by": "scraper",
+    "added_at": "2026-12-18T12:04:14.089131+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
