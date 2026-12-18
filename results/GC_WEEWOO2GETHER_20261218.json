@@ -1,15 +1,15 @@
 {
   "code": "WEEWOO2GETHER",
-  "summary": "Redeemed 217/218 | Too late 0/218 | Failed 1/218",
+  "summary": "Redeemed 218/218 | Too late 0/218 | Failed 0/218",
   "counts": {
     "players": 218,
-    "redeemed": 217,
+    "redeemed": 218,
     "too_late": 0,
-    "failed": 1,
+    "failed": 0,
     "not_eligible": 0,
     "invalid_id": 0
   },
-  "updated_at": "2026-12-18T12:14:14.292732+00:00",
+  "updated_at": "2026-12-18T12:34:37.073342+00:00",
   "results": {
     "76402332": {
       "status_class": "success",
@@ -157,9 +157,9 @@
       "timestamp": "2026-12-18T12:05:57.050600+00:00"
     },
     "89358448": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-18T12:05:57.050600+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-18T12:34:37.073342+00:00"
     },
     "90620592": {
       "status_class": "success",
