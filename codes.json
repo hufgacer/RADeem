@@ -1532,5 +1532,33 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "n4xkXb7wd": {
+    "added_by": "scraper",
+    "added_at": "2026-12-20T09:51:27.591061+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
+  },
+  "WINTER1220": {
+    "added_by": "scraper",
+    "added_at": "2026-12-20T09:51:27.591061+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
+  },
+  "UPDATE1219": {
+    "added_by": "scraper",
+    "added_at": "2026-12-20T09:51:27.591061+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
+  },
+  "VIP1219": {
+    "added_by": "scraper",
+    "added_at": "2026-12-20T09:51:27.591061+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
