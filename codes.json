@@ -1560,5 +1560,19 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "SAUL1228": {
+    "added_by": "scraper",
+    "added_at": "2026-12-30T00:58:13.387335+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
+  },
+  "SANTAHEARD": {
+    "added_by": "scraper",
+    "added_at": "2026-12-30T00:58:13.387335+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
