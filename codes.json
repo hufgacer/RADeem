@@ -1576,5 +1576,12 @@
     "redeem_attempted": true,
     "expired_reason": "TIME ERROR",
     "expired_at": "2026-12-30T00:58:35.109863+00:00"
+  },
+  "KS2027": {
+    "added_by": "scraper",
+    "added_at": "2026-12-30T06:58:14.693856+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
