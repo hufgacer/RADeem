@@ -1566,7 +1566,7 @@
     "added_at": "2026-12-30T00:58:13.387335+00:00",
     "target_discord_ids": null,
     "status": "active",
-    "redeem_attempted": false
+    "redeem_attempted": true
   },
   "SANTAHEARD": {
     "added_by": "scraper",
