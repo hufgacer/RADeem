@@ -1,15 +1,15 @@
 {
   "code": "KS2027",
-  "summary": "Redeemed 216/218 | Too late 0/218 | Failed 2/218",
+  "summary": "Redeemed 218/218 | Too late 0/218 | Failed 0/218",
   "counts": {
     "players": 218,
-    "redeemed": 216,
+    "redeemed": 218,
     "too_late": 0,
-    "failed": 2,
+    "failed": 0,
     "not_eligible": 0,
     "invalid_id": 0
   },
-  "updated_at": "2026-12-30T07:08:39.184161+00:00",
+  "updated_at": "2026-12-30T07:58:45.507660+00:00",
   "results": {
     "76402332": {
       "status_class": "success",
@@ -282,9 +282,9 @@
       "timestamp": "2026-12-30T07:01:27.207672+00:00"
     },
     "76042129": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-30T07:01:27.207672+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-30T07:58:45.507660+00:00"
     },
     "90555039": {
       "status_class": "success",
@@ -382,9 +382,9 @@
       "timestamp": "2026-12-30T07:02:28.295114+00:00"
     },
     "78384528": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-30T07:02:28.295114+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-30T07:58:45.507660+00:00"
     },
     "76271465": {
       "status_class": "success",
