@@ -1,0 +1,20 @@
+{
+  "code": "SANTAHEARD",
+  "summary": "Redeemed 0/1 | Too late 1/1 | Failed 0/1",
+  "counts": {
+    "players": 1,
+    "redeemed": 0,
+    "too_late": 1,
+    "failed": 0,
+    "not_eligible": 0,
+    "invalid_id": 0
+  },
+  "updated_at": "2026-12-30T00:58:36.810264+00:00",
+  "results": {
+    "76402332": {
+      "status_class": "code_expired",
+      "raw_msg": "TIME ERROR",
+      "timestamp": "2026-12-30T00:58:36.810264+00:00"
+    }
+  }
+}
