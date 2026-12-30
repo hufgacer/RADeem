@@ -1572,7 +1572,9 @@
     "added_by": "scraper",
     "added_at": "2026-12-30T00:58:13.387335+00:00",
     "target_discord_ids": null,
-    "status": "active",
-    "redeem_attempted": false
+    "status": "expired",
+    "redeem_attempted": false,
+    "expired_reason": "TIME ERROR",
+    "expired_at": "2026-12-30T00:58:35.109863+00:00"
   }
 }
