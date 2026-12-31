@@ -1,15 +1,15 @@
 {
   "code": "EVENT104",
-  "summary": "Redeemed 213/218 | Too late 0/218 | Failed 5/218",
+  "summary": "Redeemed 218/218 | Too late 0/218 | Failed 0/218",
   "counts": {
     "players": 218,
-    "redeemed": 213,
+    "redeemed": 218,
     "too_late": 0,
-    "failed": 5,
+    "failed": 0,
     "not_eligible": 0,
     "invalid_id": 0
   },
-  "updated_at": "2026-12-31T11:39:21.326430+00:00",
+  "updated_at": "2026-12-31T11:58:58.276284+00:00",
   "results": {
     "76402332": {
       "status_class": "success",
@@ -82,9 +82,9 @@
       "timestamp": "2026-12-31T11:29:16.022669+00:00"
     },
     "88424903": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-31T11:29:16.022669+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-31T11:58:58.276284+00:00"
     },
     "89408123": {
       "status_class": "success",
@@ -657,9 +657,9 @@
       "timestamp": "2026-12-31T11:35:09.970910+00:00"
     },
     "89522449": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-31T11:35:09.970910+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-31T11:58:58.276284+00:00"
     },
     "90030390": {
       "status_class": "success",
@@ -887,9 +887,9 @@
       "timestamp": "2026-12-31T11:37:19.387180+00:00"
     },
     "115668898": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-31T11:37:19.387180+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-31T11:58:58.276284+00:00"
     },
     "93087234": {
       "status_class": "success",
@@ -917,9 +917,9 @@
       "timestamp": "2026-12-31T11:38:11.687621+00:00"
     },
     "91686502": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-31T11:38:11.687621+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-31T11:58:58.276284+00:00"
     },
     "100633375": {
       "status_class": "success",
@@ -1032,9 +1032,9 @@
       "timestamp": "2026-12-31T11:39:21.325435+00:00"
     },
     "91849435": {
-      "status_class": "failed",
-      "raw_msg": "TIMEOUT RETRY",
-      "timestamp": "2026-12-31T11:39:21.325435+00:00"
+      "status_class": "success",
+      "raw_msg": "SUCCESS",
+      "timestamp": "2026-12-31T11:58:58.276284+00:00"
     },
     "106841445": {
       "status_class": "success",
