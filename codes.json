@@ -1583,5 +1583,12 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "EVENT104": {
+    "added_by": "scraper",
+    "added_at": "2026-12-31T11:28:14.918640+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
