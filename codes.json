@@ -1590,5 +1590,12 @@
     "target_discord_ids": null,
     "status": "active",
     "redeem_attempted": true
+  },
+  "LUCKY27": {
+    "added_by": "scraper",
+    "added_at": "2027-01-01T00:28:14.550182+00:00",
+    "target_discord_ids": null,
+    "status": "active",
+    "redeem_attempted": false
   }
 }
